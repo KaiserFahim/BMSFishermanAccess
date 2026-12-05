@@ -1,0 +1,26 @@
+{
+  "name": "BMSFishermanAccess",
+  "repo": "BMSFishermanAccess",
+  "version": "1.2.0",
+  "live": true,
+  "artifact": "artifacts/BMSFishermanAccess.jar",
+  "sha256": "908b16766bd9766be7f04571310927277f904004f362bcec49e71fa955b718dd",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/fisherman/BMSFishermanAccess",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\quest_npc_20261129\\BMSFishermanAccess.java",
+      "sha256": "6d9780eb3da54ff9ae2878eccf20c4be8a33e95cc2674f5931b4772b4a12a027",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\forge_npc_titan_20261127\\BMSFishermanAccess.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\fisherman_access_20261126\\BMSFishermanAccess.java"
+      ]
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\quest_npc_20261129\\BMSFishermanAccess-1.2.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

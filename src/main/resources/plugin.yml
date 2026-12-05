@@ -1,0 +1,32 @@
+name: BMSFishermanAccess
+version: 1.2.0
+main: bms.fisherman.BMSFishermanAccess
+api-version: '26.2'
+depend:
+- PyroFishingPro
+- LivingNPC
+commands:
+  bmsfishermanaccess:
+    description: Inspect NPC menu access and run integration checks.
+    permission: bms.fishing.admin
+permissions:
+  bms.fishing.menu:
+    description: Open the fishing main menu remotely using commands.
+    default: op
+  bms.fishing.admin:
+    description: Inspect Fisherman access status.
+    default: op
+  bms.forge.remote:
+    description: Open Forge remotely with player commands.
+    default: op
+  bms.jobs.remote:
+    description: Use Jobs remotely with player commands.
+    default: op
+  bms.quests.remote:
+    description: Open the existing Quests menu remotely using player commands.
+    default: op
+softdepend:
+- Forging999
+- ExcellentJobs
+- ExcellentQuests
+- Quests
